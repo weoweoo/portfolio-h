@@ -3,6 +3,7 @@ import { Slide } from "../components/slide";
 import { FloatingNav } from "@/components/floating-navbar";
 import Grid from "./Grid";
 import { AnimatedProjects } from "@/components/Animatedprojects";
+import Certificates from "@/components/Certificates";
 import { projects } from "@/components/lib/data";
 import Footer from "@/components/footer";
 import ContactForm from "./contact";
@@ -15,6 +16,7 @@ export default function Home() {
           { name: 'About me', link: '#' },
           { name: 'Skills', link: '#skills' },
           { name: 'Projects', link: '#projects' },
+          { name: 'Certificates', link: '#certificates' },
           { name: 'Contact', link: '#contact' },
         ]}
       />
@@ -24,12 +26,12 @@ export default function Home() {
         {/* Left side: Text */}
         <Slide delay={0.14}>
         <div className="w-full md:w-4/5 flex flex-col gap-8 z-[10] max-w-[750px]">
-          <h1 className="text-white text-[35px] md:text-[50px] font-bold">
-            Aspiring Frontend Developer
+          <h1 className="text-white text-[15px] md:text-[30px] font-bold">
+            Web Development·UI/UX·AI Prototyping·Product & Digital Strategy
           </h1>
           <p className="text-gray-400 text-[18px] md:text-[28px]">
-            Hi, I&apos;m Habsa — a Software Engineering graduate passionate about building intuitive, user-friendly interfaces.
-            I enjoy solving problems, learning new technologies, and bringing creative ideas to life on the web.
+            Hi, I&apos;m Habsa — a Software Engineering graduate who brings together UI/UX craft, 
+            rapid AI prototyping, and structured execution to turn ideas into practical digital products.
           </p>
 
           <p className="flex items-center gap-1 w-fit hover:opacity-80 focus:outline-none focus:opacity-80">
@@ -68,6 +70,10 @@ export default function Home() {
       
       <Slide delay={0.14}>
       <AnimatedProjects project={projects} />
+      </Slide>
+
+      <Slide delay={0.14}>
+      <Certificates />
       </Slide>
 
 
